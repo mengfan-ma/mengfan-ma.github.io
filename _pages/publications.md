@@ -8,6 +8,23 @@ In computer science, conference papers undergo a rigorous peer-review process an
 
 ## Preprints & Papers under Review
 
+- [Dynamic Pricing in Two-Sided Markets: Learning Barriers and Price Differentiation](https://arxiv.org/abs/2602.11691)  <br>
+  **(α–β)** with Yiding Feng, Bo Peng and Zongqi Wan  <br>
+  *Under review at Management Science **(MS)**.*  <br>
+  *A preliminary version appeared at **EC 2026** as [Searching for Optimal Prices in Two-Sided Markets](https://arxiv.org/abs/2602.11691v1).*
+
+- [Truthful-in-Expectation Mechanism with Constant Maximin-Share Guarantee](https://arxiv.org/abs/2609.35670)  <br>
+  **(α–β)** with Biaoshuai Tao and Fangxiao Wang
+
+- [Two-Sided Screening in Quality-Differentiated Markets](https://arxiv.org/abs/2611.06097)  <br>
+  **(α–β)** with Yaohao Liu and Mingyu Xiao
+
+- [Optimal Online Learning in Bilateral Trade Through Interest](https://arxiv.org/abs/2611.01999)  <br>
+  **(α–β)** with Haoyu Song and Yiran Tong
+
+- [Breaking the 4-Approximation Barrier in Strategyproof Two-Facility Location](https://arxiv.org/abs/2608.09061)  <br>
+  **(α–β)** with Bo Peng
+
 - [Facility Location Games Beyond Single-Peakedness: the Entrance Fee Model](https://arxiv.org/abs/2204.11282)  <br>
   **Mengfan Ma**, Mingyu Xiao, Tian Bai, Bakh Khoussainov
 
