@@ -9,8 +9,8 @@ In computer science, conference papers undergo a rigorous peer-review process an
 ## Preprints & Papers under Review
 
 - [Dynamic Pricing in Two-Sided Markets: Learning Barriers and Price Differentiation](https://arxiv.org/abs/2602.11691)  <br>
-  **(α–β)** with Yiding Feng, Bo Peng and Zongqi Wan  <br>
-  *Under review at Management Science **(MS)**.*  <br>
+  **(α–β)** with Yiding Feng, Bo Peng and Zongqi Wan<br>
+  *Under review at Management Science.*<br>
   *A preliminary version appeared at **EC 2026** as [Searching for Optimal Prices in Two-Sided Markets](https://arxiv.org/abs/2602.11691v1).*
 
 - [Truthful-in-Expectation Mechanism with Constant Maximin-Share Guarantee](https://arxiv.org/abs/2609.35670)  <br>
