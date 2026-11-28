@@ -3,6 +3,7 @@ layout: archive
 title: "About"
 permalink: /
 author_profile: true
+accent_content_links: true
 ---
 I am currently an Assistant Professor in the Department of Economics at [Central China Normal University](https://english.ccnu.edu.cn/) (appointed in 2025). My research lies at the intersection of theoretical computer science and economics. In particular, I am interested in problems related to **game theory**, **mechanism design**, and **contract theory**. More recently, I have a growing interest in **online learning** problems arising from the field of economics.
 

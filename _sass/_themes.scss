@@ -2,6 +2,19 @@
    SHARED THEME SETTINGS
    ========================================================================== */
 
+/* Accent links in page content */
+:root {
+  --content-link-color: #2d5fcc;
+}
+
+html[data-theme="dark"] {
+  --content-link-color: #a4baff;
+}
+
+.accent-content-links {
+  --global-link-color: var(--content-link-color);
+}
+
 /* ==========================================================================
    TYPOGRAPHY
    ========================================================================== */

@@ -3,6 +3,7 @@ layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
+accent_content_links: true
 ---
 
 {:publication-details: style="list-style-type: square;"}
@@ -48,13 +49,13 @@ In computer science, conference papers undergo a rigorous peer-review process an
 [Searching for Optimal Prices in Two-Sided Markets](https://arxiv.org/abs/2602.11691)
 
 - **(α–β)** with Yiding Feng, Bo Peng and Zongqi Wan
-- *ACM Conference on Economics and Computation **(EC 2026)***
+- *The 27th ACM Conference on Economics and Computation **(EC 2026)***
 {: publication-details }
 
 [Contracting with a Mechanism Designer](https://arxiv.org/abs/2507.12054)
 
 - **(α–β)** with Tian Bai, Yiding Feng, Yaohao Liu and Mingyu Xiao
-- *ACM Conference on Economics and Computation **(EC 2026)***
+- *The 27th ACM Conference on Economics and Computation **(EC 2026)***
 {: publication-details }
 
 [Contextual Search in Principal-Agent Games: The Curse of Degeneracy](https://arxiv.org/abs/2510.18567)
